@@ -50,21 +50,21 @@ unitary/toxic-bert
 
 🛠️ Tech Stack
 
-Python
+- Python
 
-Streamlit
+- Streamlit
 
-HuggingFace Transformers
+- HuggingFace Transformers
 
-PyTorch
+- PyTorch
 
-YouTube Data API v3
+- YouTube Data API v3
 
-Plotly
+- Plotly
 
-WordCloud
+- WordCloud
 
-Pandas
+- Pandas
 
 📊 Bot Detection Logic
 
